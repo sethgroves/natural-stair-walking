@@ -4,6 +4,8 @@ A Unity script that makes a walking character's feet land on each stair and move
 
 ![Before and after: the stock character slides on the stairs; with the script, each foot lands on a step](docs/before-after.gif)
 
+Write-up: [Feet that land on the step](https://sethgroves.dev/posts/natural-stair-walking)
+
 ## How it works
 
 - A **gate** (an invisible box) sits around each flight of stairs. It measures the step height and depth and passes them to the character. The rules fade in and out at its edges.
