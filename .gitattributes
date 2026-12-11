@@ -1,0 +1,11 @@
+* text=auto
+*.unity  merge=unityyamlmerge eol=lf
+*.prefab merge=unityyamlmerge eol=lf
+*.asset  merge=unityyamlmerge eol=lf
+*.mat    merge=unityyamlmerge eol=lf
+*.meta   eol=lf
+*.fbx  binary
+*.png  binary
+*.exr  binary
+*.sh eol=lf
+*.py eol=lf
